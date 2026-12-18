@@ -24,3 +24,58 @@ paper/
 # Local presentation artifacts (not part of the source release)
 scripts/generate_volo_orchestrator_slide.py
 volo_vlm_orchestrator_diagram.pptx
+
+# ========================================
+# Agentic VLA - Local Experiment Artifacts
+# ========================================
+
+# Python environments
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Datasets and experiment outputs
+/data/
+/datasets/
+/results/
+/checkpoints/
+/outputs/
+/logs/
+/wandb/
+/runs/
+/recovery_lerobot/
+
+# Model weights and serialized datasets
+*.safetensors
+*.ckpt
+*.pth
+*.pt
+*.hdf5
+*.h5
+*.npz
+*.npy
+*.parquet
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Temporary files
+*.log
+*.bak
+*.tmp
+*.incomplete
+core
+core.[0-9]*
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+

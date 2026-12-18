@@ -1,0 +1,129 @@
+{
+  "variants": {
+    "A": {
+      "episodes": 15,
+      "valid_perturbations": 15,
+      "task_success_rate": 0.3333,
+      "recovery_success_rate": 0.3333,
+      "clean_recovery_rate": 0.3333,
+      "butter_preservation_rate": 1.0,
+      "regression_record_rate": 1.0,
+      "dispatch_rate": 0.0,
+      "switched_episodes": 0,
+      "success_after_switch": null,
+      "discarded_actions": 0,
+      "mean_total_steps": 499.6,
+      "mean_success_recovery_steps": 322.6
+    },
+    "B0": {
+      "episodes": 15,
+      "valid_perturbations": 15,
+      "task_success_rate": 0.0667,
+      "recovery_success_rate": 0.0667,
+      "clean_recovery_rate": 0.0667,
+      "butter_preservation_rate": 0.9333,
+      "regression_record_rate": 1.0,
+      "dispatch_rate": 1.0,
+      "switched_episodes": 15,
+      "success_after_switch": 0.0667,
+      "discarded_actions": 25,
+      "mean_total_steps": 514.8,
+      "mean_success_recovery_steps": 306
+    },
+    "B": {
+      "episodes": 15,
+      "valid_perturbations": 15,
+      "task_success_rate": 0.2,
+      "recovery_success_rate": 0.2,
+      "clean_recovery_rate": 0.2,
+      "butter_preservation_rate": 1.0,
+      "regression_record_rate": 1.0,
+      "dispatch_rate": 1.0,
+      "switched_episodes": 15,
+      "success_after_switch": 0.2,
+      "discarded_actions": 26,
+      "mean_total_steps": 513.4,
+      "mean_success_recovery_steps": 342
+    },
+    "C": {
+      "episodes": 15,
+      "valid_perturbations": 15,
+      "task_success_rate": 0.3333,
+      "recovery_success_rate": 0.3333,
+      "clean_recovery_rate": 0.3333,
+      "butter_preservation_rate": 1.0,
+      "regression_record_rate": 0.3333,
+      "dispatch_rate": 0.3333,
+      "switched_episodes": 5,
+      "success_after_switch": 0.0,
+      "discarded_actions": 11,
+      "mean_total_steps": 505.06666666666666,
+      "mean_success_recovery_steps": 339.4
+    }
+  },
+  "paired": {
+    "B0": {
+      "comparison": "B0 vs A",
+      "common_valid_episodes": 15,
+      "repaired": [],
+      "regressed": [
+        37,
+        45,
+        46,
+        47
+      ],
+      "net_improvement": -4,
+      "delta": -0.2667,
+      "mcnemar_p": 0.125
+    },
+    "B": {
+      "comparison": "B vs A",
+      "common_valid_episodes": 15,
+      "repaired": [
+        35
+      ],
+      "regressed": [
+        37,
+        42,
+        45
+      ],
+      "net_improvement": -2,
+      "delta": -0.1333,
+      "mcnemar_p": 0.625
+    },
+    "C": {
+      "comparison": "C vs A",
+      "common_valid_episodes": 15,
+      "repaired": [
+        39,
+        40,
+        49
+      ],
+      "regressed": [
+        37,
+        42,
+        47
+      ],
+      "net_improvement": 0,
+      "delta": 0.0,
+      "mcnemar_p": 1.0
+    }
+  },
+  "async": {
+    "submitted": 65,
+    "executed": 31,
+    "completed": 31,
+    "replaced": 34,
+    "cancelled": 0,
+    "errors": 0,
+    "accepted": 5,
+    "guard_reasons": {
+      "no_regression": 24,
+      "valid_pending_recovery": 6
+    },
+    "replacement_ratio": 0.5231,
+    "mean_inference_sec": 3.6952471952264507,
+    "mean_delay_steps": 46.4,
+    "max_delay_steps": 62
+  }
+}

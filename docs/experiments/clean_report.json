@@ -1,0 +1,11 @@
+{
+  "episodes": 5,
+  "task_success": 5,
+  "stable_final_success": 5,
+  "natural_regression_episodes": 0,
+  "dispatches": 0,
+  "completed": 20,
+  "terminal_discarded": 5,
+  "TN": 15,
+  "FPR": 0.0
+}

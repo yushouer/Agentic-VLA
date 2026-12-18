@@ -1,0 +1,28 @@
+{
+  "suite": "libero_10",
+  "task_id": 1,
+  "heldout_init_start": 35,
+  "heldout_init_end": 49,
+  "trials_per_variant": 15,
+  "max_episode_steps": 520,
+  "normal_policy": "pi05_libero",
+  "recovery_policy": "recovery_500_v1/200",
+  "slow_agent": "agent_v3_balanced/step_0300",
+  "monitor_interval": 5,
+  "max_anchor_age": 20,
+  "stable_steps": 5,
+  "fast_memory_capacity": 8,
+  "max_recovery_dispatches": 1,
+  "variants": {
+    "A": "Base Full Retry",
+    "B0": "Oracle Base Replan",
+    "B": "Oracle Recovery LoRA",
+    "C": "Hybrid Async VLM Recovery"
+  },
+  "oracle_assisted": {
+    "anchor_confirmation": true,
+    "current_state_verification": true,
+    "recovery_precondition": true,
+    "hybrid_failure_detection": false
+  }
+}
